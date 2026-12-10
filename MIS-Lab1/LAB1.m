@@ -114,7 +114,7 @@ for skok = 1:nS
     % Pętla testująca po różnych punktach pracy
     for punkt = 1:nP
         Tzew0 = punkt_pracy2(punkt,1);
-        Tkz0  = punkt_pracy2(punkt,2);
+        Tkz0  = punkt_pracy2(punkt,2);x
         Fp0   = punkt_pracy2(punkt,3);
 
         fprintf('\nPunkt nr %d: Tkz0 = %.2f, Fp0 = %.4f, Tzew0 = %.2f\n', punkt, Tzew0, Tkz0, Fp0);
